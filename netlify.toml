@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  # ou "yarn build" / "pnpm build" selon votre gestionnaire
+
+[build.environment]
+  # version node voulue (optionnel si déjà défini dans package.json)
+  NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = true
