@@ -1,10 +1,8 @@
 [build]
   command = "npm run build"
-  publish = "dist"
-  # ou "yarn build" / "pnpm build" selon votre gestionnaire
+  publish = "dist/client"
 
 [build.environment]
-  # version node voulue (optionnel si déjà défini dans package.json)
   NODE_VERSION = "18"
 
 [[redirects]]
